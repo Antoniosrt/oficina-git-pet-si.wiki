@@ -1,0 +1,1 @@
+Wiki para guardar infos necessárias
